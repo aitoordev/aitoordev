@@ -21,5 +21,7 @@ Actualmente estoy aprendiendo y mejorando mis conocimientos en desarrollo web y 
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aitoordev&layout=compact&langs_count=8&theme=tokyonight)
+## 💻 Most Used Languages
+
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-used-languages?username=aitoordev&theme=tokyonight)
 </div>
