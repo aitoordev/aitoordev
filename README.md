@@ -18,4 +18,6 @@ Actualmente estoy aprendiendo y mejorando mis conocimientos en desarrollo web y 
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
+
+## 💻 Most Used Languages ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aitoordev&layout=compact&theme=tokyonight)
 </div>
